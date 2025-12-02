@@ -1,0 +1,55 @@
+[
+    {
+        "id":1,
+        "title": "London Calling",
+        "artist": "The Clash",
+        "year": 1979,
+        "genre": "Punk",
+        "cover": "./resources/covers/london_calling.jpg",
+        "tracklist": ["London Calling", "Brand New Cadillac", "Jimmy Jazz", "Hateful",
+    "Rudie Can't Fail", "Spanish Bombs", "The Right Profile", "Lost In The Supermarket",
+    "Clampdown", "The Guns Of Brixton", "Wrong 'Em Boyo", "Death Or Glory", "Koka Kola",
+    "The Card Cheat", "Lover's Rock", "Four Horsemen", "I'm Not Down", "Revolution Rock", "Train In Vain"]
+    },
+    {
+        "id":2,
+        "title": "Cuenta a Dios tus Planes",
+        "artist": "Javier Blake",
+        "year": 2025,
+        "genre": "Alternative",
+        "cover": "./resources/covers/cuenta_dios_tus_planes.jpg",
+        "tracklist": ["Bomba Atómica", "Talismán", "Cosas De Grande", "Romeo", "Mudanza", "Tiempo al Tiempo", "Rio Grande", 
+        "Piensame", "Diciembre 22", "Afterpari"]   
+    },
+    {
+        "id":3,
+        "title": "Warning",
+        "artist": "Green Day",
+        "year": 2000,
+        "genre": "Alternative/Rock",
+        "cover": "./resources/covers/warning.jpg",
+        "tracklist": ["Warning", "Blood, Sex and Booze", "Church on Sunday", "Fashion Victim", "Castaway", "Misery", "Deadbeat Holiday"	,
+        "Hold On", "Jackass", "Waiting", "Minority", "Minority"]        
+    },
+    {
+        "id":4,
+        "title": "Nevermind",
+        "artist": "Nirvana",
+        "year": 1991,
+        "genre": "Grunge",
+        "cover": "./resources/covers/nevermind.jpg",
+        "tracklist": ["Smells Like Teen Spirit", "In Bloom", "Come as You Are", "Breed", "Lithium",
+        "Polly", "Territorial Pissings", "Drain You", "Lounge Act", "Stay Away", "On a Plain", 	"Something in the Way"]        
+    },
+    {
+        "id":5,
+        "title": "American Football",
+        "artist": "American Football",
+        "year": 1999,
+        "genre": "Emo/Math Rock",
+        "cover": "./resources/covers/american_football.jpg",
+        "tracklist": ["Never Meant", "The Summer Ends", "Honestly?", "For Sure.", "You Know I Should Be Leaving Soon",
+        "But the Regrets Are Killing Me", "I'll See You When We're Both Not So Emotional", "Stay Home", "The One with the Wurlitzer", "Stay Away"]        
+    }
+
+]

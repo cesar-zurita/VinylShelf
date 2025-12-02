@@ -1,0 +1,127 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.albumGallery{
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.albumGallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.albumGallery img:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.album-lightbox{
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    align-items: center;
+    opacity: 1;
+    display: none;
+    justify-content: center;
+    
+}
+
+.lightbox-content{
+    background: #e4d8d8;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 900px;
+    display: flex;
+    gap: 30px;
+    color: white;
+    position: relative;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.lightbox-content h1, h2, h3{
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.lightbox-content h2{
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.lightbox-content p {
+    margin: 0 0 8px 0; /* menos separación */
+}
+
+
+.lightbox-content h3{
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.lightbox-content .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.album-lightbox img{
+    height: 500px;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.tracklist {
+    margin-top: 20px;
+
+}
+
+.tracklist {
+    margin-bottom: 10px;
+    font-size: 1.2 rem;
+}
+
+.tracklist ol {
+    padding-left: 20px;
+}
+
+.tracklist li {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+#close-btn{
+    
+    cursor: pointer;
+}
+
+#close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 30px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+#close-btn:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
